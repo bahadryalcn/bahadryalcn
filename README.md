@@ -8,7 +8,7 @@ I'm a senior software engineer and team lead at Firisbe, a payments company in I
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [bycoda](https://github.com/bahadryalcn/bycoda) | Desktop workspace that runs coding agents such as Claude Code, Codex and Gemini CLI next to your projects, with terminals, Git diffs and worktrees in one window | Tauri, Rust, React, TypeScript |
+| [bycoda](https://github.com/bahadryalcn/bycoda) | Desktop workspace that runs coding agents such as Claude Code, Codex and Antigravity next to your projects, with terminals, Git diffs and worktrees in one window | Tauri, Rust, React, TypeScript |
 | [bykit](https://github.com/bahadryalcn/bykit) | Command-line file tools for coding agents: edit, find, read, json, sql, shot, run | Rust |
 | [ByShoot](https://github.com/bahadryalcn/byshoot) | Annotated screenshots and MP4 screen recording | Tauri, Rust, TypeScript |
 | [teams-bar-hider](https://github.com/bahadryalcn/teams-bar-hider) | Tray helper that hides the Microsoft Teams screen-sharing toolbar on Windows and macOS | C#, Swift |
